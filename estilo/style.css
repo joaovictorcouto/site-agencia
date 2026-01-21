@@ -1,0 +1,34 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&display=swap');
+
+
+:root {
+    --fonte-titulo: "Carter One", sans-serif;
+    --fonte-corpo: "Chocolate Classical Sans", sans-serif;
+    --fonte-destaque: "";
+    --cor-01: #FAD03C;
+    --cor-02: #FA9E3C;
+    --cor-03: #3C8BFA;
+    --cor-04: #5B687A;
+    --cor-05: #000000;
+    --cor-06: #ffffff;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-color: lightgrey;
+}
+
+header {
+    background-color: var(--cor-06);
+}
+
+nav {
+    display: flex;
+}
