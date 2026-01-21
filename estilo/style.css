@@ -4,11 +4,11 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Carter+One&display=swap');
 
-
 :root {
     --fonte-titulo: "Carter One", sans-serif;
     --fonte-corpo: "Chocolate Classical Sans", sans-serif;
     --fonte-destaque: "";
+
     --cor-01: #FAD03C;
     --cor-02: #FA9E3C;
     --cor-03: #3C8BFA;
@@ -16,7 +16,6 @@
     --cor-05: #000000;
     --cor-06: #ffffff;
     --cor-07: #2b66b8;
-
 }
 
 * {
@@ -25,12 +24,12 @@
 }
 
 body {
-    background-color: lightgrey;
+    background-color: var(--cor-04);
+    font-family: var(--fonte-corpo);
 }
 
 header {
     background-color: var(--cor-06);
-    padding: 10px;
 }
 
 header h1 {
@@ -40,16 +39,20 @@ header h1 {
     padding: 20px;
 }
 
+nav {
+    background-color: #c9c9c9;
+    padding: 7px 10px 7px 10px;
+}
+
 nav a {
     text-decoration: none;
     color: var(--cor-05);
     font-weight: bold;
-    padding: 7px 10px 7px 10px;
+    padding: 7px 20px;
 }
 
 nav a:hover {
-    background-color: var(--cor-03);
-    color: var(--cor-06);
+    background-color: var(--cor-02);
     border-radius: 4px;
 }
 
@@ -59,15 +62,23 @@ nav a:active {
 
 section {
     background-color: var(--cor-02);
-    padding: 20px;
     text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+section h1 {
+    text-shadow: 1px 1px 2px var(--cor-05);
+}
+
+section h2 {
+    font-size: 2em;
+    padding-bottom: 30px;
 }
 
 section p {
-    display: block;
     max-width: 500px;
     margin: auto;
-    padding: 10px;
 }
 
 section#img-principal {
@@ -75,14 +86,156 @@ section#img-principal {
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
-    padding-top: 50px;
+    background-attachment: fixed;
+}
+
+section#img-principal h1 {
+    color: var(--cor-06);
+    padding-bottom: 30px;
+}
+
+section#img-principal p {
+    color: var(--cor-06);
     padding-bottom: 50px;
 }
 
-article.pacotes {
-    display: inline-block;
+section#img-principal button {
+    background-color: var(--cor-03);
+    color: var(--cor-06);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
     width: 200px;
-    height: 200px;
+    height: 50px;
+    font-size: 1.3em;
+}
+
+#pacotes-promocionais h2 {
+    padding-bottom: 30px;
+    color: var(--cor-05);
+    font-size: 2em;
+}
+
+#blocos-pacotes {
+    display: flex;
+    justify-content: center;
+    /*alinhamento horizontal*/
+    align-items: center;
+    /*alinhamento vertical*/
+}
+
+article.destinos {
+    width: 250px;
+    height: 250px;
     margin: 10px;
     border-radius: 10px;
+}
+
+article.destinos h2 {
+    font: normal normal 2.5em var(--fonte-corpo);
+    text-align: center;
+    padding: 10px;
+    font-size: 1.5em;
+    color: var(--cor-06);
+    font-weight: bold;
+}
+
+article.destinos p {
+    font-size: 1em;
+    color: var(--cor-06);
+    font-weight: bold;
+    padding: 50px;
+    text-transform: uppercase;
+}
+
+article.destinos button {
+    background-color: var(--cor-03);
+    color: var(--cor-06);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+}
+
+article.destinos button:hover {
+    background-color:
+        var(--cor-07);
+}
+
+article.maceio {
+    background-image: url("../imagens/maceio-bg.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+article.fortaleza {
+    background-image: url("../imagens/fortaleza-bg.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+article.porto-de-galinhas {
+    background-image: url("../imagens/porto-de-galinhas-bg.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+section#sobre {
+    background-color: var(--cor-06);
+    text-align: justify;
+}
+
+section#sobre h2 {
+    font: normal normal 2.5em var(--fonte-corpo);
+    text-align: center;
+    padding: 10px;
+    font-size: 2em;
+    color: var(--cor-05);
+    font-weight: bold;
+}
+
+section#sobre p {
+    padding: 20px 0px 20px 0px;
+    font-size: 1.1em;
+}
+
+p.label {
+    padding-top: 10px;
+}
+
+input {
+    width: 60%;
+    padding: 5px;
+    margin: auto;
+}
+
+textarea {
+    width: 60%;
+    padding: 10px 5px;
+    margin: auto;
+}
+
+#contato button {
+    display: block;
+    margin: auto;
+    background-color: var(--cor-03);
+    color: var(--cor-06);
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 200px;
+    height: 50px;
+    font-size: 1.3em;
+    margin: 10px auto;
+}
+
+footer {
+    background-color: var(--cor-06);
+    text-align: center;
+    padding: 10px;
 }
